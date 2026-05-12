@@ -430,7 +430,7 @@ padding-top:25px;
 
     /* ================= MOBILE ================= */
 
-    @media(max-width:768px){
+   /* @media(max-width:768px){
 
       body{
         padding:10px;
@@ -506,7 +506,97 @@ padding-top:25px;
         margin-top:15px;
       }
 
-    }
+    }*/
+
+    /* ================= MOBILE TABLE CARD VIEW ================= */
+
+@media(max-width:768px){
+
+  .table-responsive{
+    overflow-x: hidden !important;
+  }
+
+  .custom-table{
+    width:100%;
+    min-width:100% !important;
+    border:none;
+  }
+
+  .custom-table thead{
+    display:none;
+  }
+
+  .custom-table,
+  .custom-table tbody,
+  .custom-table tr,
+  .custom-table td{
+    display:block;
+    width:100%;
+  }
+
+  .custom-table tr{
+    background:#fff;
+    border:1px solid #ececec;
+    border-radius:18px;
+    margin-bottom:18px;
+    padding:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.06);
+  }
+
+  .custom-table td{
+    border:none;
+    border-bottom:1px solid #f1f1f1;
+    padding:12px 10px;
+    text-align:left;
+    white-space:normal;
+    font-size:14px;
+  }
+
+  .custom-table td:last-child{
+    border-bottom:none;
+    padding-top:15px;
+  }
+
+  /* LABELS */
+
+  .custom-table td:nth-child(1)::before{
+    content:"आर्थिक वर्ष : ";
+    font-weight:700;
+    color:#7d1431;
+  }
+
+  .custom-table td:nth-child(2)::before{
+    content:"एकूण जमा : ";
+    font-weight:700;
+    color:#7d1431;
+  }
+
+  .custom-table td:nth-child(3)::before{
+    content:"एकूण खर्च : ";
+    font-weight:700;
+    color:#7d1431;
+  }
+
+  .custom-table td:nth-child(4)::before{
+    content:"बाकी रक्कम : ";
+    font-weight:700;
+    color:#7d1431;
+  }
+
+  .custom-table td:nth-child(5)::before{
+    content:"PDF : ";
+    font-weight:700;
+    color:#7d1431;
+    display:block;
+    margin-bottom:10px;
+  }
+
+  .pdf-btn{
+    width:100%;
+    justify-content:center;
+  }
+
+}
 
     /* ================= SMALL MOBILE ================= */
 
